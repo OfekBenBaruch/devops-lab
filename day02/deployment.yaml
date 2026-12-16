@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: shop
+  name: shop
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: shop
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: shop
+    spec:
+      containers:
+      - image: httpd
+        name: httpd
+        resources: {}
+status: {}
